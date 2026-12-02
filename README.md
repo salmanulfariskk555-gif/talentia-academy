@@ -1,0 +1,1 @@
+# Talentia Academy Website\n\nResponsive static website built with HTML, CSS and JavaScript.\n\n## Deploy on Hostinger\nUpload `index.html`, `styles.css`, and `script.js` to the `public_html` folder.\n
