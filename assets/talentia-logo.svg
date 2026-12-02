@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title">
+<title id="title">Talentia Academy</title>
+<g fill="none">
+<path d="M28 36h112v23H91v75H66V59H28z" fill="#09294b"/>
+<path d="M116 36h31l-23 23H93z" fill="#f59a23"/>
+</g>
+<text x="170" y="91" font-family="Inter,Arial,sans-serif" font-size="76" font-weight="800" letter-spacing="-3" fill="#09294b">Talentia</text>
+<text x="174" y="126" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="500" letter-spacing="12" fill="#526174">ACADEMY</text>
+</svg>
