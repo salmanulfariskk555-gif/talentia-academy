@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
 <title id="title">Talentia Academy</title>
-<g>
-<path fill="#071f57" d="M22 72 204 4 386 72 204 141Z"/>
-<path fill="#0874ed" d="M79 94 190 135 190 231 79 190Z"/>
-<path fill="#071f57" d="M218 135 342 92 342 178 218 221Z"/>
-<path fill="#071f57" d="M375 72 387 72 387 148 375 148Z"/>
-<path fill="#071f57" d="M365 148 Q381 132 397 148 L390 183 Q381 193 372 183Z"/>
+<desc id="desc">Talentia Academy logo with a navy and blue graduation cap symbol.</desc>
+<g transform="translate(35 55)">
+  <path fill="#09265f" d="M0 115 230 0 460 115 230 230Z"/>
+  <path fill="#0875ee" d="M65 164 207 211 207 445 65 397Z"/>
+  <path fill="#09265f" d="M253 211 405 163 405 356 253 404Z"/>
+  <path fill="#09265f" d="M435 113h18v181h-18z"/>
+  <path fill="#09265f" d="M419 292q25-28 50 0l-11 59q-14 19-28 0z"/>
 </g>
-<text x="425" y="155" font-family="Arial,Helvetica,sans-serif" font-size="132" font-weight="800" letter-spacing="-5" fill="#071f57">Talentia</text>
-<text x="480" y="225" font-family="Arial,Helvetica,sans-serif" font-size="54" font-weight="700" letter-spacing="24" fill="#0874ed">ACADEMY</text>
+<text x="535" y="318" font-family="Arial, Helvetica, sans-serif" font-size="250" font-weight="800" letter-spacing="-8" fill="#09265f">Talentia</text>
+<text x="635" y="425" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="38" fill="#0875ee">ACADEMY</text>
 </svg>
