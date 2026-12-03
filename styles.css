@@ -131,3 +131,36 @@
 .enquiry-form small{font-size:11px;color:#68788a}
 @media(max-width:850px){.hero-main,.intro-band{grid-template-columns:1fr}.hero-copy-main{padding:55px 6%}.hero-photo{min-height:260px}.intro-photo{min-height:240px}.academy-grid{grid-template-columns:1fr}.academy-tile p{min-height:0}.feature-grid{grid-template-columns:repeat(2,1fr)}.program-grid{grid-template-columns:repeat(2,1fr)}.tech-hero,.banking-inner,.contact-layout{grid-template-columns:1fr}.tech-hero-image{min-height:230px}.banking-visual{min-height:260px}}
 @media(max-width:600px){.site-header{padding:0 5%;gap:8px}.site-header .brand img{width:145px}.nav{top:65px}.hero-copy-main{padding:42px 6%}.hero-copy-main h1{font-size:39px}.hero-photo{min-height:220px}.intro-band>div:last-child{padding:35px 6%}.stats-grid div{padding:14px}.academy-overview,.academy-section{padding:45px 0}.feature-grid{gap:10px}.feature-grid article{padding:16px}.feature-grid h3{font-size:15px}.feature-grid p{font-size:12px}.program-grid,.tech-grid{grid-template-columns:1fr}.program-image{height:190px}.program-content p{min-height:0}.cert-list{padding:0 14px}.cert-list article{gap:13px;align-items:flex-start}.cert-mark{flex-basis:68px;height:68px;font-size:10px}.cert-mark b{font-size:15px}.cert-list h3{font-size:15px}.cert-list p{font-size:12px}.tech-hero{padding:23px;margin-bottom:42px}.tech-hero h2{font-size:31px}.tech-image{height:190px}.tech-content{padding:19px}.experience-grid{grid-template-columns:1fr;gap:20px}.banking-section,.contact-section{padding:48px 0}.banking-visual{min-height:210px}.contact-layout{gap:28px}.enquiry-form{padding:20px}.footer-top{align-items:center}.footer nav{gap:13px}.footer .brand img{width:155px}}
+
+/* Banking and insurance programme details */
+.banking-benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding-top:0;padding-bottom:60px}
+.banking-benefit{background:#173b65;border-radius:15px;padding:22px;color:#fff;min-height:170px}
+.banking-benefit>span{font-size:25px;color:#8dbdff}.banking-benefit h3{font-size:18px;margin:14px 0 5px}.banking-benefit p{font-size:14px;color:#d3e2f3;line-height:1.5;margin:0}
+.banking-programmes{padding-top:65px;padding-bottom:65px}
+.banking-course-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.bank-course-card,.insurance-course-card{background:#fff;border:1px solid #e0e7ef;border-radius:15px;overflow:hidden;box-shadow:0 8px 25px #0c2b4810}
+.bank-course-image{height:210px;background-position:center;background-size:cover}
+.branch-manager-img{background-image:url('https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1100&q=85')}
+.bank-course-body{padding:23px}.bank-course-label{display:inline-block;background:#e1f7ec;color:#167c4b;border-radius:20px;padding:6px 10px;font-size:11px;font-weight:800}
+.bank-course-body h3{font-size:21px;line-height:1.35;margin:12px 0}
+.bank-course-meta{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;color:#637287;font-size:13px;margin:10px 0 15px}
+.bank-course-meta strong{color:#14824f;font-size:16px}
+.bank-course-body>p{color:#596a7d;font-size:14px;line-height:1.6}
+.bank-course-facts{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.bank-course-facts div{background:#f2f6fb;padding:12px;border-radius:9px}
+.bank-course-facts small{display:block;color:#728196;font-size:11px;margin-bottom:5px}
+.bank-course-facts b{font-size:13px;color:#17385c}
+.bank-course-body .bank-eligibility,.bank-course-body .bank-note{font-size:13px}
+.bank-course-body .bank-source{font-size:11px;color:#8794a4}
+.bank-course-body>a,.insurance-course-card a{display:inline-block;color:#0875ee;font-size:13px;font-weight:800;margin-top:8px}
+.insurance-section{background:#f3f7fc;padding:65px 0}
+.programme-count{display:inline-block;background:#ddf8e9;color:#14794b;padding:7px 13px;border-radius:22px;font-weight:800;font-size:12px;margin-top:8px}
+.programme-subheading{font-size:22px;margin:32px 0 15px}
+.insurance-course-card{display:flex;align-items:center;gap:22px;padding:22px}
+.insurance-brand-mark{flex:0 0 112px;height:100px;display:grid;place-content:center;text-align:center;background:#f4eaf2;color:#842b69;border-radius:12px;font-size:15px}
+.insurance-brand-mark b{font-size:17px}
+.insurance-course-card h3{margin:0 0 8px;font-size:20px}
+.insurance-course-card p{font-size:13px;line-height:1.6;color:#627287}
+.insurance-note{font-size:12px;color:#718096;margin-top:15px}
+@media(max-width:850px){.banking-benefits{grid-template-columns:repeat(2,1fr)}.banking-course-grid{grid-template-columns:1fr}}
+@media(max-width:600px){.banking-benefits{grid-template-columns:1fr 1fr;gap:10px;padding-bottom:40px}.banking-benefit{padding:15px;min-height:150px}.banking-benefit h3{font-size:15px}.banking-benefit p{font-size:12px}.banking-programmes,.insurance-section{padding:45px 0}.bank-course-body{padding:18px}.bank-course-body h3{font-size:18px}.insurance-course-card{align-items:flex-start;padding:15px;gap:13px}.insurance-brand-mark{flex-basis:78px;height:78px;font-size:11px}.insurance-brand-mark b{font-size:13px}.insurance-course-card h3{font-size:17px}}
