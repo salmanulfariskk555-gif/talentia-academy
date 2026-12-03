@@ -164,3 +164,26 @@
 .insurance-note{font-size:12px;color:#718096;margin-top:15px}
 @media(max-width:850px){.banking-benefits{grid-template-columns:repeat(2,1fr)}.banking-course-grid{grid-template-columns:1fr}}
 @media(max-width:600px){.banking-benefits{grid-template-columns:1fr 1fr;gap:10px;padding-bottom:40px}.banking-benefit{padding:15px;min-height:150px}.banking-benefit h3{font-size:15px}.banking-benefit p{font-size:12px}.banking-programmes,.insurance-section{padding:45px 0}.bank-course-body{padding:18px}.bank-course-body h3{font-size:18px}.insurance-course-card{align-items:flex-start;padding:15px;gap:13px}.insurance-brand-mark{flex-basis:78px;height:78px;font-size:11px}.insurance-brand-mark b{font-size:13px}.insurance-course-card h3{font-size:17px}}
+
+/* Detailed Insurance and NBFC programme cards */
+.insurance-programme-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:30px}
+.insurance-programme-card{background:#fff;border:1px solid #dfe7f0;border-radius:17px;padding:23px;box-shadow:0 10px 30px rgba(12,35,64,.06);min-width:0}
+.insurance-card-top{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.programme-number{font-size:10px;font-weight:800;letter-spacing:1px;color:#0875ee}
+.insurance-card-top h3{font-size:20px;line-height:1.35;color:#102c4c;margin:8px 0}
+.insurance-role{font-size:13px;line-height:1.5;color:#617287;margin:0}
+.duration-pill{flex:none;background:#e4f8ed;color:#13834d;border-radius:30px;padding:7px 10px;font-size:12px;font-weight:800}
+.salary-line{font-size:28px;font-weight:800;color:#079b57;margin-top:20px}
+.salary-note{font-size:13px;font-weight:700;color:#354b62;margin:4px 0 18px}
+.programme-table-wrap{overflow-x:auto}
+.programme-table{width:100%;border-collapse:collapse;font-size:12px;text-align:left}
+.programme-table th,.programme-table td{padding:11px 7px;border-top:1px solid #e9eef4;vertical-align:top}
+.programme-table th{font-weight:800;color:#334c68}
+.programme-table td{color:#52647a}
+.programme-table th:last-child,.programme-table td:last-child{text-align:right}
+.programme-detail{font-size:13px;line-height:1.65;color:#53657a;margin:15px 0}
+.programme-detail b{color:#1c3551}
+.programme-highlight{display:inline-block;background:#e3f8eb;color:#0c8950;border-radius:25px;padding:7px 11px;font-size:11px;font-weight:800;margin-top:4px}
+.programme-source{font-size:10px;color:#8b98a8;margin:12px 0 4px}
+.programme-enquire{display:inline-block;margin-top:10px;color:#0875ee;font-weight:800;font-size:13px}
+@media(max-width:760px){.insurance-programme-list{grid-template-columns:1fr;gap:15px}.insurance-programme-card{padding:18px}.insurance-card-top h3{font-size:18px}.programme-table{font-size:11px}.programme-table th,.programme-table td{padding:10px 5px}}
