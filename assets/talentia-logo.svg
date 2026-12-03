@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 500" role="img" aria-labelledby="title desc">
 <title id="title">Talentia Academy</title>
 <desc id="desc">Talentia Academy logo with a navy and blue graduation cap symbol.</desc>
 <g transform="translate(35 55)">
@@ -9,5 +9,5 @@
   <path fill="#09265f" d="M419 292q25-28 50 0l-11 59q-14 19-28 0z"/>
 </g>
 <text x="535" y="318" font-family="Arial, Helvetica, sans-serif" font-size="250" font-weight="800" letter-spacing="-8" fill="#09265f">Talentia</text>
-<text x="635" y="425" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="38" fill="#0875ee">ACADEMY</text>
+<text x="635" y="425" font-family="Arial, Helvetica, sans-serif" font-size="105" font-weight="700" letter-spacing="25" fill="#0875ee">ACADEMY</text>
 </svg>
