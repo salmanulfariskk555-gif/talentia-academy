@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://salmanulfariskk555-gif.github.io/talentia-academy/sitemap.xml
